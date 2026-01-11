@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: testRunner.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 10.849 sec <<< FAILURE!
+Valid Login(Login Functionality)  Time elapsed: 10.052 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at stepDefinitions.LoginSteps.user_should_be_logged_in_successfully(LoginSteps.java:37)
+	at ?.user should be logged in successfully(file:///C:/Users/srikanth/eclipse-workspace/Automation/src/test/resources/Features/Login.feature:27)
+

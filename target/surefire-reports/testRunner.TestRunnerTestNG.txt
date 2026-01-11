@@ -1,0 +1,13 @@
+-------------------------------------------------------------------------------
+Test set: testRunner.TestRunnerTestNG
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 10.43 sec <<< FAILURE!
+runScenario(testRunner.TestRunnerTestNG)  Time elapsed: 7.416 sec  <<< FAILURE!
+java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at org.testng.Assert.assertTrue(Assert.java:67)
+	at stepDefinitions.LoginSteps.user_should_be_logged_in_successfully(LoginSteps.java:38)
+	at ?.user should be logged in successfully(file:///C:/Users/srikanth/eclipse-workspace/Automation/src/test/resources/Features/Login.feature:27)
+
