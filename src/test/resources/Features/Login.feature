@@ -16,12 +16,21 @@
 #""
 ## (Comments)
 #Sample Feature Definition Template
-@Smoke
-Feature: Login Functionality
+
+@testing
+Feature: Validation of Youtube search
 
   Scenario: Valid Login
-    Given user opens the browser
-    And user navigates to login page
-    When user enters username "Admin" and password "admin123"
-    And clicks on login button
+    When the user launches "https://www.youtube.com/" page in Loginsteps page
+    When the user enters "Latest telugu songs" in YtSearchBox in Loginsteps page
+    When the user presses Enter in YtSearchBox in Loginsteps page
+    Then the user clicks on Song in the Loginsteps pagess
+    Then the user clicks on skip in the Loginsteps page
+    And the user waits for "40" seconds
+
+
+
+
+
+
 
