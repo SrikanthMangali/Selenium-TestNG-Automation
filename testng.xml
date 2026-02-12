@@ -6,6 +6,4 @@
             <class name="pageObjects.LoginTest"/>
         </classes>
     </test>
-
-    <test name="Edge Test"
 </suite>
